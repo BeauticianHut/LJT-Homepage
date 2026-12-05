@@ -36,7 +36,7 @@ author:
   kaggle:
   stackoverflow:
   artstation:
-  bluesky: "bsky.app"
+  bluesky:
   facebook:
   flickr:
   foursquare:
@@ -119,7 +119,7 @@ facebook:
   username:
   app_id:
   publisher:
-og_image: og-image.png
+og_image:
 og_description:
 social:
   type: Person
