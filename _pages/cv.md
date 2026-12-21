@@ -15,6 +15,7 @@ Education
   * Supervisor: Professor Junxian He
 * **B.Eng.**, Shanghai Jiao Tong University, 2020 - 2024
   * Graduated in June 2024
+  * Advisor: Professor Junxian He
 
 Research Experience
 ======
@@ -40,4 +41,4 @@ Publications
 
 Honors and Awards
 ======
-* Zhiyuan Honor Scholarship, Shanghai Jiao Tong University
+* Received the Zhiyuan Honor Scholarship at Shanghai Jiao Tong University.
